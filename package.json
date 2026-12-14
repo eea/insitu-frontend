@@ -2,7 +2,7 @@
   "name": "insitu-frontend",
   "description": "A Volto-powered Plone frontend",
   "license": "MIT",
-  "version": "2.48.1",
+  "version": "2.48.2",
   "scripts": {
     "postinstall": "make omelette && make patches",
     "start": "razzle start",
@@ -103,7 +103,7 @@
     "@eeacms/volto-embed-content": "1.0.2",
     "@eeacms/volto-embed-static-content": "1.0.4",
     "@eeacms/volto-globalsearch": "4.1.1",
-    "@eeacms/volto-insitu-policy": "0.1.58",
+    "@eeacms/volto-insitu-policy": "0.1.59",
     "@eeacms/volto-plotlycharts": "14.0.7",
     "@eeacms/volto-searchlib": "5.0.0",
     "@eeacms/volto-tableau": "9.0.4",
