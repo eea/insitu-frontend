@@ -103,7 +103,7 @@
     "@eeacms/volto-embed-content": "2.0.0",
     "@eeacms/volto-embed-static-content": "2.0.0",
     "@eeacms/volto-globalsearch": "5.0.0",
-    "@eeacms/volto-insitu-policy": "0.1.58",
+    "@eeacms/volto-insitu-policy": "0.1.59",
     "@eeacms/volto-plotlycharts": "15.0.0",
     "@eeacms/volto-searchlib": "8.0.0",
     "@eeacms/volto-tableau": "10.0.0",

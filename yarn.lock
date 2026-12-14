@@ -2526,13 +2526,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-insitu-policy@npm:0.1.58":
-  version: 0.1.58
-  resolution: "@eeacms/volto-insitu-policy@npm:0.1.58"
+"@eeacms/volto-insitu-policy@npm:0.1.59":
+  version: 0.1.59
+  resolution: "@eeacms/volto-insitu-policy@npm:0.1.59"
   dependencies:
     "@eeacms/volto-block-style": "*"
     "@eeacms/volto-eea-design-system": "*"
-    "@eeacms/volto-eea-website-theme": "*"
+    "@eeacms/volto-eea-website-theme": <6.0.0
     "@eeacms/volto-globalsearch": "*"
     "@eeacms/volto-listing-block": "*"
     "@eeacms/volto-searchlib": "*"
@@ -2540,7 +2540,7 @@ __metadata:
     "@elastic/search-ui": 1.21.2
     "@tanstack/react-table": ^8.17.3
     uuid: ^14.0.0
-  checksum: 54c74055cb33ad8b06e7bc5976c13acfd287957c99ef89181403f951ac1431aece4b38363e9515c7337de17a887010d7d4824e0e813bf826d67bbe7936e78011
+  checksum: f5ac834e0aed75c03606b9e2a49b91a4d53b561360c97eb733f3585637dac39596e9000b90846df9681d8aff6f53cd07b06f707d9863dac28a52859532c7e479
   languageName: node
   linkType: hard
 
@@ -18086,7 +18086,7 @@ __metadata:
     "@eeacms/volto-embed-content": 2.0.0
     "@eeacms/volto-embed-static-content": 2.0.0
     "@eeacms/volto-globalsearch": 5.0.0
-    "@eeacms/volto-insitu-policy": 0.1.58
+    "@eeacms/volto-insitu-policy": 0.1.59
     "@eeacms/volto-plotlycharts": 15.0.0
     "@eeacms/volto-searchlib": 8.0.0
     "@eeacms/volto-tableau": 10.0.0
