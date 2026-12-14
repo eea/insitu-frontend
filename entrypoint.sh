@@ -1,19 +1,12 @@
 #!/usr/bin/env bash
-set -Ex
+set -Eeuo pipefail
 
-function apply_rebuild {
-  mkdir -p /app/src/addons
-  gosu node yarn develop
-  gosu node yarn
-  gosu node yarn build
-}
-
-# Should we re-build
-test -n "$REBUILD" && apply_rebuild
-
-if [[ "$1" == "yarn"* || "$1" == "node"* ]]; then
+if [[ "${1:-}" == "yarn"* || "${1:-}" == "node"* ]]; then
   echo "Starting Volto"
-  exec gosu node "$@"
+  if [ "$(id -u)" = "0" ] && command -v gosu >/dev/null 2>&1; then
+    exec gosu node "$@"
+  fi
+  exec "$@"
 fi
 
 exec "$@"
